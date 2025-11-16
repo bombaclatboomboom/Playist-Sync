@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Song Details - Solstice Sound</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="Homepage.html" class="logo">Solstice<span>Sound</span></a>
+        <div class="nav-links">
+            <a href="Search.html">Search</a>
+            <a href="Profile.html" class="user-profile-link">Profile</a>
+            <button id="logout-button" class="logout-button">Logout</button>
+        </div>
+    </nav>
+
+    <header class="detail-header">
+        <img src="https://picsum.photos/400/400?random=8" alt="Album Art">
+        <div class="detail-info">
+            <h1>Blinding Lights</h1>
+            <!-- We'll replace this static text with dynamic data -->
+            <p>The Weeknd • <span id="album-name">Loading album...</span></p>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-header"><h3>More by The Weeknd</h3></div>
+        <div class="grid-container">
+             <div class="card">
+                <img src="https://picsum.photos/300/300?random=9" alt="Album Cover">
+                <div class="card-content"><div class="card-title">Save Your Tears</div><div class="card-subtitle">The Weeknd</div></div>
+            </div>
+             <div class="card">
+                <img src="https://picsum.photos/300/300?random=10" alt="Album Cover">
+                <div class="card-content"><div class="card-title">Starboy</div><div class="card-subtitle">The Weeknd</div></div>
+            </div>
+        </div>
+    </main>
+<!-- Add this to Song.html -->
+    <script type="module" src="scripts/security.js"></script>
+    <script type="module" src="scripts/song.js"></script>
+    <script type="module">
+        import { logout } from './scripts/auth.js';
+        document.getElementById('logout-button').addEventListener('click', logout);
+    </script>
+</body>
+</html>

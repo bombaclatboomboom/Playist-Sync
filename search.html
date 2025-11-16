@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search - Solstice Sound</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body> <!-- Default (Summer) theme -->
+    <nav class="navbar">
+        <a href="Homepage.html" class="logo">Solstice<span>Sound</span></a>
+        <div class="nav-links">
+            <a href="Search.html">Search</a>
+            <a href="Profile.html" class="user-profile-link">Profile</a>
+            <button id="logout-button" class="logout-button">Logout</button>
+        </div>
+    </nav>  
+    <header class="page-header">
+        <h2>Search for Music</h2>
+        <p>Find your favorite songs, artists, and playlists.</p>
+    </header>
+
+    <div class="search-container">
+        <input type="text" class="search-bar" placeholder="What do you want to listen to?">
+    </div>
+
+    <main>
+        <div class="page-header"><h3>Songs</h3></div>
+        <div class="grid-container" id="songs-grid">
+            <!-- Placeholder Song Cards -->
+            <div class="card">
+                <img src="https://picsum.photos/300/300?random=5" alt="Album Cover">
+                <div class="card-content"><div class="card-title">Island in the Sun</div><div class="card-subtitle">Weezer</div></div>
+            </div>
+             <div class="card">
+                <img src="https://picsum.photos/300/300?random=6" alt="Album Cover">
+                <div class="card-content"><div class="card-title">Blinding Lights</div><div class="card-subtitle">The Weeknd</div></div>
+            </div>
+        </div>
+
+        <div class="page-header"><h3>Artists</h3></div>
+        <div class="grid-container" id="artists-grid">
+             <!-- Placeholder Artist Cards -->
+            <div class="card">
+                <img src="https://picsum.photos/300/300?random=7" class="artist-img" alt="Artist Photo">
+                <div class="card-content"><div class="card-title">Taylor Swift</div><div class="card-subtitle">Artist</div></div>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="scripts/security.js"></script>
+    <!-- We will add scripts/search.js here later -->
+</body>
+</html>

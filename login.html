@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Solstice Sound</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body class="winter-theme">
+
+    <div class="auth-container">
+        <div class="form-wrapper">
+            <h1>Welcome Back</h1>
+            
+            <!-- Email/Password Form -->
+            <form id="loginForm">
+                <div class="form-control">
+                    <input type="email" id="loginEmail" placeholder="Email" required>
+                </div>
+                <div class="form-control">
+                    <input type="password" id="loginPassword" placeholder="Password" required>
+                </div>
+                <button type="submit" class="auth-button" id="btnLogin">Log In</button>
+            </form>
+
+            <!-- Divider -->
+            <div class="divider">OR</div>
+
+            <!-- Spotify Login Button -->
+            <button class="auth-button spotify" id="btnSpotifyLogin">
+                <img src="https://storage.googleapis.com/pr-newsroom-wp/1/2018/11/Spotify_Logo_CMYK_White.png" alt="Spotify Logo">
+                Continue with Spotify
+            </button>
+
+            <div class="alt-action">
+                New to Solstice Sound? <a href="Signup.html">Sign Up Now</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- We will use BOTH login scripts now -->
+    <script type="module" src="scripts/login.js"></script>
+    <script type="module" src="scripts/auth.js"></script>
+    <script type="module">
+        // This connects the new Spotify button to our auth.js logic
+        import { redirectToAuth } from './scripts/auth.js';
+        document.getElementById('btnSpotifyLogin').addEventListener('click', redirectToAuth);
+    </script>
+</body>
+</html>

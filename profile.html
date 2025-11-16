@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - Solstice Sound</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="Homepage.html" class="logo">Solstice<span>Sound</span></a>
+        <div class="nav-links">
+            <a href="Search.html">Search</a>
+            <a href="Profile.html" class="user-profile-link">Profile</a>
+            <button id="logout-button" class="logout-button">Logout</button>
+        </div>
+    </nav>
+
+    <!-- NEW: Main container for profile info -->
+    <main class="profile-container">
+        <div id="loading-message">Loading your profile...</div>
+        
+        <div id="profile-content" class="hidden">
+            <div class="profile-header">
+                <img id="profile-image" class="artist-img" src="" alt="Profile Picture">
+                <div class="profile-info">
+                    <h1 id="profile-display-name"></h1>
+                    <p id="profile-email"></p>
+                    <div id="profile-metadata">
+                        <p><strong id="profile-followers"></strong> Followers</p>
+                        •
+                        <a id="profile-link" href="#" target="_blank">View on Spotify</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- We can add more sections here later, like top artists/tracks -->
+        </div>
+    </main>
+    
+    <script type="module" src="scripts/security.js"></script>
+    <script type="module" src="scripts/profile.js"></script> <!-- The new script for this page -->
+    <script type="module">
+        import { logout } from './scripts/auth.js';
+        document.getElementById('logout-button').addEventListener('click', logout);
+    </script>
+</body>
+</html>
